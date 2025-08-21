@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "894780003770",
+    "project_id": "moodify-f4774",
+    "storage_bucket": "moodify-f4774.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:894780003770:android:0d8c860206eaf85199b983",
+        "android_client_info": {
+          "package_name": "com.example.moodify"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDyzQhvzTYca1faijI9P0bjRsQPcGVyA0c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
